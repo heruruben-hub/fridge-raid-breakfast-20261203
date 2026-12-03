@@ -1,4 +1,8 @@
-"""Fridge Raid Breakfast entry: writes the recipe to entry.txt."""
+"""Fridge Raid Breakfast entry: writes the fixed recipe text to entry.txt.
+
+The recipe is kept verbatim in ENTRY below; main() only validates its
+length and writes it to the output file.
+"""
 
 import os
 
